@@ -1,7 +1,0 @@
-id,task,answers,zero,one,lora
-a,passage,"[""Hill Park"", ""Hill""]",Hill,West,Hill Park
-b,passage,"[""UNANSWERABLE""]",blue,blue,UNANSWERABLE
-c,passage,"[""east""]",east,east,UNANSWERABLE
-d,passage,"[""UNANSWERABLE""]",UNANSWERABLE,red,UNANSWERABLE
-e,short,"[""April""]",March,April,april
-f,math,"[""1/4""]",.25,1,0.25
