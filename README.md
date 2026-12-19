@@ -2,13 +2,15 @@
 
 **LoRA got 22 more passage questions right out of 350 than zero-shot prompting.** The model made 18 more correct decisions to decline when the passage lacked an answer. On answerable questions, the net gain was four exact matches. It also declined 19 more answerable questions.
 
-[Explore the results](#explore-the-results) · [Compare tasks](#three-tasks-one-test-set) · [Score your own predictions](#score-your-own-predictions)
+[Open the live demo](https://yirenyinjiuzui.github.io/flan-t5-evaluation/) · [Explore the results](#explore-the-results) · [Compare tasks](#three-tasks-one-test-set) · [Score your own predictions](#score-your-own-predictions)
 
 ![The same 350 questions, scored in pairs. LoRA gained 34 exact matches and lost 12 against zero-shot.](preview.png)
 
 ## Explore the results
 
-Download the ZIP, extract it and open [explore.html](explore.html) in a browser. Choose a task, switch between pairs of methods or toggle English and Chinese. Each square represents one question, grouped by outcome. The viewer works offline.
+Choose a task, then compare two methods on the same questions. Each square represents one question, grouped by outcome.
+
+For offline use, [download the ZIP](https://codeload.github.com/yirenyinjiuzui/flan-t5-evaluation/zip/refs/heads/main), extract it and open `explore.html` in a browser. Both versions support English and Chinese.
 
 Start with **Zero-shot → LoRA** on the passage task. Of 350 questions, both runs got 174 right and 130 wrong. LoRA fixed 34 errors and introduced 12. Looking at the same questions side by side explains the net change.
 
